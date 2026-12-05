@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dorothée Shop | Mode à Bujumbura</title>
+<meta name="theme-color" content="#111111">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dorothée Shop">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--bg:#fff;--soft:#f3f1ed;--ink:#111;--muted:#666;--line:#e3e0da;--acc:#9a6b2f;--btn:#111;--bt:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--soft:#1d1d1d;--ink:#f2f0ec;--muted:#a8a5a0;--line:#2e2e2e;--acc:#d6a860;--btn:#f2f0ec;--bt:#111}}
+:root[data-theme="dark"]{--bg:#121212;--soft:#1d1d1d;--ink:#f2f0ec;--muted:#a8a5a0;--line:#2e2e2e;--acc:#d6a860;--btn:#f2f0ec;--bt:#111}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+.top{background:var(--btn);color:var(--bt);text-align:center;font-size:14px;padding:8px 12px;letter-spacing:.04em}
+header{border-bottom:1px solid var(--line);padding:16px 0}header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font:700 26px Georgia,serif;letter-spacing:.02em}.logo span{color:var(--acc)}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-weight:600;font-size:15px}
+nav b{background:var(--acc);color:#fff;border-radius:99px;padding:1px 8px;font-size:13px}
+.hero{background:var(--soft);padding:54px 0;text-align:center}
+.hero h1{font:700 clamp(32px,7vw,56px)/1.1 Georgia,serif;margin:0 0 12px}
+.hero p{color:var(--muted);margin:0 auto 24px;max-width:520px;font-size:19px}
+.btn{display:inline-block;background:var(--btn);color:var(--bt);padding:13px 28px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px system-ui,sans-serif;letter-spacing:.03em}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:11px 26px;margin-left:8px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:20px 0 4px}
+.chip{border:1px solid var(--ink);background:var(--bg);color:var(--ink);padding:9px 18px;border-radius:99px;cursor:pointer;font:600 15px system-ui,sans-serif}
+.chip.on{background:var(--ink);color:var(--bg)}
+#q{flex:1;min-width:180px;padding:11px 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif}
+#n{color:var(--muted);font-size:15px;margin:6px 0 16px}
+.g{display:grid;gap:22px 16px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));padding-bottom:50px}
+.im{aspect-ratio:3/4;background:var(--soft);display:grid;place-items:center;overflow:hidden;position:relative}
+.im img{width:100%;height:100%;object-fit:cover}
+.im svg{width:46%;stroke:var(--muted);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.tg{position:absolute;top:8px;left:8px;background:var(--btn);color:var(--bt);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px}
+.fv{position:absolute;top:6px;right:6px;width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:21px;cursor:pointer;line-height:1}
+.fv.on{color:#c0392b}
+.cat{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-top:10px}
+.nm{font-weight:600;margin:2px 0}.pr{color:var(--muted);font-size:15px;margin-bottom:10px}
+.rs{display:block;width:100%;text-align:center;padding:11px;font-size:15px}
+.rs[aria-disabled=true]{opacity:.45;pointer-events:none}
+.info{background:var(--soft);padding:48px 0}.info .g{padding:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.info h3{margin:0 0 6px;font:700 20px Georgia,serif}.info p{margin:0;color:var(--muted)}
+footer{background:var(--btn);color:var(--bt);text-align:center;padding:26px 12px;font-size:15px}
+.md{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;justify-content:center;align-items:flex-start;padding:calc(20px + env(safe-area-inset-top,0px)) 16px 20px;overflow:auto;z-index:50}
+.md[hidden]{display:none}
+.bx{background:var(--bg);color:var(--ink);width:100%;max-width:580px;padding:26px 24px;margin:auto;position:relative}
+.bx h2{font:700 26px Georgia,serif;margin:0 40px 10px 0}
+.bx .x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;background:none;color:var(--ink);font-size:26px;cursor:pointer}
+.bx ol{padding-left:20px;margin:12px 0}.bx li{margin-bottom:8px}
+.bx .ab{background:var(--soft);padding:14px 16px;margin:16px 0}
+.bx .ab b{color:var(--acc)}
+.fl{list-style:none;padding:0;margin:14px 0}
+.fl li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:9px 0}
+.fl button{border:0;background:none;color:var(--muted);cursor:pointer;font-size:15px;text-decoration:underline}
+.ct{padding:52px 0;text-align:center}.ct h2{font:700 30px Georgia,serif;margin:0 0 8px}.ct p{color:var(--muted);margin:0 auto;max-width:480px}
+.ct .nb{font:700 30px Georgia,serif;color:var(--ink);margin:16px 0 20px}.ct .btn{margin:4px}.ct .btn.o{margin-left:4px}.ct .ad{margin-top:18px;font-size:15px}
+.btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.lg{display:flex;align-items:center;gap:4px;font-size:15px}.lg button{border:0;background:none;color:var(--muted);font:600 15px system-ui,sans-serif;cursor:pointer;padding:6px}.lg button.on{color:var(--ink);text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="top" data-i="top"></div>
+<header><div class="w"><div class="logo">Dorothée <span>Shop</span></div>
+<nav><a href="#catalogue" data-i="nav_cat"></a><a href="#contact" data-i="nav_ct"></a><a href="#" id="how" data-i="nav_how"></a><a href="#" id="favb">♡ <span data-i="nav_fav"></span> <b id="fc">0</b></a></nav>
+<div class="lg"><button data-l="fr">FR</button>|<button data-l="ki">KI</button></div></div></header>
+
+<div class="hero"><div class="w">
+<h1 data-i="h1"></h1>
+<p data-i="hp"></p>
+<a class="btn" href="#catalogue" data-i="btn_cat"></a><a class="btn o" href="#" id="how2" data-i="nav_how"></a>
+</div></div>
+
+<section id="catalogue"><div class="w">
+<div class="bar" id="types"></div>
+<div class="bar" id="chips" style="padding-top:12px"></div>
+<div class="bar" style="padding-top:8px"><input id="q" type="search" aria-label="Rechercher"></div>
+<div id="n"></div>
+<div class="g" id="grid"></div>
+</div></section>
+
+<section class="info" id="infos"><div class="w"><div class="g">
+<div><h3 data-i="i1t"></h3><p data-i="i1x"></p></div>
+<div><h3 data-i="i2t"></h3><p data-i="i2x"></p></div>
+<div><h3 data-i="i3t"></h3><p data-i="i3x"></p></div>
+<div><h3 data-i="i4t"></h3><p data-i="i4x"></p></div>
+</div></div></section>
+
+<section class="ct" id="contact"><div class="w">
+<h2 data-i="nav_ct"></h2>
+<p data-i="ct_p"></p>
+<div class="nb" id="cnum"></div>
+<a class="btn" id="cwa" href="#" data-i="ct_wa"></a><a class="btn o" id="ccall" href="#" data-i="ct_call"></a>
+<p class="ad" data-i="ct_ad"></p>
+</div></section>
+
+<footer data-i="foot"></footer>
+
+<div class="md" id="m-how" hidden><div class="bx" role="dialog" aria-modal="true">
+<button class="x" data-x aria-label="×">×</button>
+<h2 data-i="how_t"></h2>
+<p data-i="how_p"></p>
+<ol><li data-i="s1"></li><li data-i="s2"></li><li data-i="s3"></li><li data-i="s4"></li><li data-i="s5"></li></ol>
+<div class="ab"><b data-i="ab_t"></b> <span data-i="ab_x"></span></div>
+<a class="btn" href="#catalogue" data-x data-i="btn_cat"></a>
+</div></div>
+
+<div class="md" id="m-fav" hidden><div class="bx" role="dialog" aria-modal="true">
+<button class="x" data-x aria-label="×">×</button>
+<h2 data-i="fav_t"></h2>
+<div id="fb"></div>
+</div></div>
+
+<script>
+var NUM="33781919679"; // NUMÉRO DE TEST (à remplacer par celui de la boutique, ex. 257XXXXXXXX)
+var T={fr:{
+top:"Acheter · Louer · Réserver, depuis chez vous ou de l’étranger",nav_cat:"Catalogue",nav_ct:"Contact",nav_how:"Comment ça marche",nav_fav:"Favoris",
+h1:"Élégance et style, à Bujumbura",hp:"Robes, costumes, chemises, cravates et plus. Achetez, louez ou réservez votre article en un message WhatsApp.",btn_cat:"Voir le catalogue",
+how_t:"Comment ça marche ?",how_p:"Ce site permet de consulter la boutique à distance, de commander ou de réserver sans avoir à vous déplacer.",
+s1:"Consultez le catalogue depuis chez vous, quand vous voulez.",s2:"Ajoutez vos coups de cœur ♡ : vos favoris sont gardés pour vous.",s3:"Envoyez un message WhatsApp à Dorothée : il contient l’article choisi et la liste de vos favoris.",s4:"Dorothée vous répond et confirme la disponibilité, le prix, la livraison ou le retrait, et le paiement.",s5:"Achetez, louez ou réservez votre article.",
+ab_t:"Vous vivez à l’étranger ?",ab_x:"Vous pouvez louer, réserver ou acheter, pour vous ou pour un proche, sans vous déplacer. Tout est confirmé directement avec Dorothée avant tout paiement, et rien n’est payé sur ce site.",
+fav_t:"Mes favoris",fav_empty:"Aucun favori pour l’instant. Appuyez sur ♡ sur un article pour le garder ici.",fav_note:"Ces articles seront montrés à Dorothée dans votre message.",rm:"Retirer",fav_send:"Envoyer mes favoris à Dorothée",wa_soon:"WhatsApp bientôt",
+i1t:"Comment réserver ?",i1x:"Choisissez un article, appuyez sur le bouton WhatsApp et envoyez le message déjà prêt.",i2t:"Louer un article",i2x:"Certains articles sont à louer pour vos cérémonies. La durée et les conditions sont confirmées avec la boutique.",i3t:"Où nous trouver ?",i3x:"Bujumbura, Burundi. L’adresse exacte sera ajoutée bientôt.",i4t:"Paiement",i4x:"Le paiement se fait avec la boutique, pas sur ce site.",
+ct_p:"Une question, un article à réserver ou à louer ? Écrivez-nous ou appelez-nous.",ct_wa:"Écrire sur WhatsApp",ct_call:"Appeler",ct_ad:"Bujumbura, Burundi · l’adresse exacte sera ajoutée bientôt",ct_none:"Numéro bientôt disponible",foot:"Dorothée Shop · Bujumbura, Burundi",
+all:"Tout",buy:"Achat",rent:"Location",srch:"Rechercher un article…",one:"article",many:"articles",price:"Prix à venir",rprice:"Prix de location à venir",res:"Réserver sur WhatsApp",loc:"Louer sur WhatsApp",rsoon:"Réservation bientôt",
+c_Robes:"Robes",c_Costumes:"Costumes",c_Chemises:"Chemises",c_Cravates:"Cravates",c_Nylons:"Nylons",
+m_res:"Bonjour Dorothée Shop, je souhaite réserver : ",m_rent:"Bonjour Dorothée Shop, je souhaite louer : ",m_favs:"Mes favoris :",k_buy:"(achat)",k_rent:"(location)",m_fav:"Bonjour Dorothée Shop, voici les articles qui m’intéressent :",m_q:"Bonjour Dorothée Shop, j’ai une question."},
+ki:{
+top:"Kugura, Gukota, kubikisha",nav_cat:"Ibigurishwa",nav_ct:"Duhamagare",nav_how:"Intumbero yacu",nav_fav:"Ibishimwe",
+h1:"Kwambara neza i Bujumbura",hp:"Ikanzu, ikositime, ishati, ikaruvati (hamwe n'ibindi). Gura, kota canke ubikishe ivyo mwashimye biciye kuri WhatsApp",btn_cat:"Raba ibihari",
+how_t:"Intumbero yacu",how_p:"Iyi page ishoboza abipfuza kuraba, gutumako no kubikisha ibidandazwa utarinze urishikira kukibanza.",
+s1:"Raba Ibigurishwa aho muherereye hose",s2:"Shirako agatima : ivyo mwashimye tubitegure kubwanyu",s3:"Turungikire biciye kuri WhatsApp : Message iza irimwo ivyo mwahisemwo n'ivyo mwashimye",s4:"Turabishura, tubabwire ko ivyo mwaguze bikihari, ibiciro, gutora ivyaguzwe hamwe no kuriha",s5:"Kugura, Gukota no Kubikisha",
+ab_t:"Muha hanze y'igihugu ?",ab_x:"Murashobora gukota, kubikisha canke kugura, mwigurira canke mugurira incuti, mutarinze murishikira. Vyose vyemezwa na Dorothée imbere yo kuriha, vyose bigurigwa kuri Boutique.",
+fav_t:"Ivyo nashimye",fav_empty:"Nta kirashimwe uyu mwanya. Fyonda kugatima kuco mwashimye mukibike ngaha",fav_note:"Ivyo mwahisemwo bizoca bigaragara muri message yanyu",rm:"Gufuta",fav_send:"kurungika ivyo nahisemwo",wa_soon:"WhatsApp vuba",
+i1t:"Ingene mubikisha",i1x:"Rungika message",i2t:"Gukota",i2x:"Ibidandazwa bimwe bimwe vyemerewe gukota gusa, igihe n'ibisabwa bibanje kwemezwa",i3t:"Aho mudusanga",i3x:"Bujumbura, Burundi. Ikibanza kizomenyeshwa vuba",i4t:"Kuriha",i4x:"Kuriha bibera kuri Boutique",
+ct_p:"Ikibazo, Twandikire canke muduhamagare",ct_wa:"Kwandika kuri WhatsApp",ct_call:"Kuduhamagara",ct_ad:"Bujumbura, Burundi. Ikibanza kizomenyeshwa vuba",ct_none:"Numero",foot:"Dorothée Shop. Bujumbura, Burundi",
+all:"Vyose",buy:"Ibigurishwa",rent:"Ibikoteshwa",srch:"Kurondera",one:"ibihari",many:"ibihari",price:"Ibiciro",rprice:"Ibiciro vyo Gukota",res:"Bikisha",loc:"Kota aha",rsoon:"Kubikisha",
+c_Robes:"Ikanzu",c_Costumes:"Ikositime",c_Chemises:"Ishati",c_Cravates:"Ikaruvati",c_Nylons:"Imvutano",
+m_res:"Mwiriwe Dorothée Shop, Nipfuza kubikisha : ",m_rent:"Mwiriwe Dorothée Shop, Nipfuza gukota : ",m_favs:"Ivyo nashimye :",k_buy:"(kugura)",k_rent:"(gukota)",m_fav:"Mwiriwe Dorothée Shop, ibi nivyo nahisemwo :",m_q:"Mwiriwe Dorothée Shop, ndafise ikibazo :"}};
+var L="fr";try{if(localStorage.getItem("ds_lang")==="ki")L="ki"}catch(e){}
+function t(k){return T[L][k]}
+function A(c,n,ty){return{c:c,n:n,p:"",i:"",t:ty||"Achat"}}
+var P=[A("Robes","Robe élégante (exemple)"),A("Robes","Robe de soirée (exemple)"),A("Robes","Robe décontractée (exemple)"),
+A("Costumes","Costume classique (exemple)"),A("Costumes","Costume de cérémonie (exemple)"),
+A("Chemises","Chemise (exemple)"),A("Chemises","Chemise de nylon (exemple)"),
+A("Cravates","Cravate unie (exemple)"),A("Cravates","Cravate à motifs (exemple)"),
+A("Nylons","Nylon (exemple)"),A("Nylons","Nylon noir (exemple)"),
+A("Robes","Robe de cérémonie (exemple)","Location"),A("Costumes","Costume de mariage (exemple)","Location"),A("Cravates","Cravate de cérémonie (exemple)","Location")];
+P.forEach(function(x,i){x.k="a"+i});
+var cats=["Tout"].concat(P.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)===i}));
+var types=["Tout","Achat","Location"];
+var cur="Tout",ty="Tout",F=[],$=function(i){return document.getElementById(i)},qa=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+try{F=JSON.parse(localStorage.getItem("ds_fav")||"[]")}catch(e){F=[]}
+function G(k){return P.filter(function(x){return x.k===k})[0]}
+F=F.filter(G);
+function sv(){try{localStorage.setItem("ds_fav",JSON.stringify(F))}catch(e){}}
+var ico='<svg viewBox="0 0 48 48"><path d="M24 12a4 4 0 1 1 4 4v3L44 31a3 3 0 0 1-2 5H6a3 3 0 0 1-2-5l16-12v-3"/></svg>';
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function lab(c){return c==="Tout"?t("all"):c==="Achat"?t("buy"):c==="Location"?t("rent"):t("c_"+c)}
+function lnk(m){return NUM?'href="https://wa.me/'+NUM+'?text='+encodeURIComponent(m)+'" target="_blank" rel="noopener noreferrer"':'href="#" aria-disabled="true"'}
+function favTxt(){return F.length?"\n\n"+t("m_favs")+"\n"+F.map(function(k){var x=G(k);return "• "+x.n+" "+(x.t==="Location"?t("k_rent"):t("k_buy"))}).join("\n"):""}
+function draw(){var q=$("q").value.toLowerCase().trim();
+var R=P.filter(function(x){return(cur==="Tout"||x.c===cur)&&(ty==="Tout"||x.t===ty)&&(x.n+" "+lab(x.c)).toLowerCase().indexOf(q)>-1});
+$("n").textContent=R.length+" "+(R.length>1?t("many"):t("one"));
+$("grid").innerHTML=R.map(function(x){var loc=x.t==="Location",on=F.indexOf(x.k)>-1;
+var msg=t(loc?"m_rent":"m_res")+x.n+" ("+lab(x.c)+")."+favTxt();
+return '<article><div class="im">'+(x.i?'<img src="'+esc(x.i)+'" alt="'+esc(x.n)+'" loading="lazy">':ico)+'<span class="tg">'+lab(x.t)+'</span><button class="fv'+(on?" on":"")+'" data-k="'+x.k+'" aria-pressed="'+on+'" aria-label="♡">'+(on?"♥":"♡")+'</button></div><div class="cat">'+esc(lab(x.c))+'</div><div class="nm">'+esc(x.n)+'</div><div class="pr">'+(x.p?esc(x.p):t(loc?"rprice":"price"))+'</div><a class="btn rs" '+lnk(msg)+'>'+(NUM?t(loc?"loc":"res"):t("rsoon"))+'</a></article>'}).join("")}
+function rf(){$("fc").textContent=F.length;
+if(!F.length){$("fb").innerHTML="<p>"+t("fav_empty")+"</p>";return}
+$("fb").innerHTML="<p>"+t("fav_note")+'</p><ul class="fl">'+F.map(function(k){var x=G(k);return '<li><span>'+esc(x.n)+' · '+lab(x.t)+'</span><button data-r="'+k+'">'+t("rm")+'</button></li>'}).join("")+'</ul><a class="btn rs" '+lnk(t("m_fav")+favTxt())+'>'+(NUM?t("fav_send"):t("wa_soon"))+'</a>'}
+function rc(){[["types",types,ty],["chips",cats,cur]].forEach(function(a){$(a[0]).innerHTML=a[1].map(function(c){return '<button class="chip'+(c===a[2]?" on":"")+'" data-c="'+c+'">'+esc(lab(c))+'</button>'}).join("")})}
+function ap(){document.documentElement.lang=L==="ki"?"rn":"fr";
+qa("[data-i]").forEach(function(e){e.textContent=t(e.dataset.i)});$("q").placeholder=t("srch");
+qa(".lg button").forEach(function(b){b.classList.toggle("on",b.dataset.l===L)});
+var cw=$("cwa"),cc=$("ccall"),cn=$("cnum");
+if(NUM){cn.textContent="+"+NUM;cw.href="https://wa.me/"+NUM+"?text="+encodeURIComponent(t("m_q")+favTxt());cc.href="tel:+"+NUM;cw.target=cc.target="_blank";cw.rel=cc.rel="noopener noreferrer"}
+else{cn.textContent=t("ct_none");cw.setAttribute("aria-disabled","true");cc.setAttribute("aria-disabled","true")}
+rc();rf();draw()}
+$("types").addEventListener("click",function(e){var b=e.target.closest(".chip");if(b){ty=b.dataset.c;rc();draw()}});
+$("chips").addEventListener("click",function(e){var b=e.target.closest(".chip");if(b){cur=b.dataset.c;rc();draw()}});
+$("grid").addEventListener("click",function(e){var b=e.target.closest(".fv");if(!b)return;var k=b.dataset.k,i=F.indexOf(k);
+if(i>-1)F.splice(i,1);else F.push(k);sv();rf();draw()});
+$("fb").addEventListener("click",function(e){var b=e.target.closest("[data-r]");if(!b)return;F.splice(F.indexOf(b.dataset.r),1);sv();rf();draw()});
+function op(id){return function(e){e.preventDefault();$(id).hidden=false}}
+$("how").addEventListener("click",op("m-how"));$("how2").addEventListener("click",op("m-how"));$("favb").addEventListener("click",op("m-fav"));
+qa(".md").forEach(function(m){m.addEventListener("click",function(e){if(e.target===m||e.target.closest("[data-x]"))m.hidden=true})});
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(!a)return;e.preventDefault();var u=a.href,w=null;if(window.self===window.top){window.location.href=u;return}try{w=window.open(u,"_blank")}catch(x){}if(w)return;try{window.top.location.href=u;return}catch(x){}var b=document.getElementById("wafb");if(!b){b=document.createElement("div");b.id="wafb";b.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:99;background:#fff;color:#111;border:1px solid #ccc;border-radius:12px;padding:14px;font:14px/1.4 sans-serif;box-shadow:0 4px 20px rgba(0,0,0,.25)";document.body.appendChild(b)}b.innerHTML="";var p=document.createElement("p");p.style.margin="0 0 8px";p.textContent="WhatsApp ne s’ouvre pas ici. Copiez ce lien et ouvrez-le dans votre navigateur :";var i=document.createElement("input");i.readOnly=true;i.value=u;i.style.cssText="width:100%;box-sizing:border-box;padding:8px;font-size:13px";i.onfocus=function(){i.select()};var c=document.createElement("button");c.textContent="Fermer";c.style.cssText="margin-top:8px;padding:8px 14px";c.onclick=function(){b.remove()};b.appendChild(p);b.appendChild(i);b.appendChild(c)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")qa(".md").forEach(function(m){m.hidden=true})});
+qa(".lg button").forEach(function(b){b.addEventListener("click",function(){L=b.dataset.l;try{localStorage.setItem("ds_lang",L)}catch(e){}ap()})});
+$("q").addEventListener("input",draw);ap();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+</body>
+</html>
